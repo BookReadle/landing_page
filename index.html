@@ -11,7 +11,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>BookReadle — Remember more of what you read</title>
-  <meta name="description" content="BookReadle turns nonfiction books into active-recall sessions that help you remember what you read.">
+  <meta name="description" content="Remember what you read with short quizzes and spaced reviews for your nonfiction books.">
   <meta property="og:title" content="Remember more of what you read.">
   <meta property="og:description" content="Active recall and intelligent review for nonfiction readers.">
   <meta property="og:image" content="assets/og-green.png">
@@ -20,45 +20,32 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header class="mast"><div class="wrap bar">
-    <a class="brand" href="./"><img src="assets/logo.png" width="38" height="38" alt="">BookReadle</a>
-    <nav aria-label="Main"><a href="#method">The method</a><a class="nav-app" href="https://app.bookreadle.com/">Open BookReadle <span aria-hidden="true">↗</span></a></nav>
-  </div></header>
-  <main id="main">
-    <section class="hero"><div class="wrap spread">
-      <div class="intro">
-        <p class="eyebrow"><span class="rule"></span> A reading companion for nonfiction</p>
-        <h1>Close the book.<br><em>Keep the idea.</em></h1>
-        <p class="lead">You remember loving the chapter. Can you explain it a week later? BookReadle helps you bring the ideas back with short chapter quizzes and spaced reviews.</p>
-        <a class="cta" href="https://app.bookreadle.com/">Open BookReadle <span aria-hidden="true">↗</span></a>
-        <p class="note">Sign in with your BookReadle invitation.</p>
+  <header class="wrap"><a class="brand" href="./" aria-label="BookReadle home"><img src="assets/logo.png" width="36" height="36" alt="">BookReadle</a><a class="how-link" href="#how">How it works <span aria-hidden="true">↓</span></a></header>
+  <main>
+    <section class="intro wrap" aria-labelledby="headline">
+      <div class="copy">
+        <h1 id="headline">Remember what<br>you <em>read.</em></h1>
+        <p>Ever loved a book, then struggled to explain it? BookReadle helps you remember the ideas in your nonfiction books with short chapter quizzes and timely reviews.</p>
+        <a class="cta" href="https://app.bookreadle.com/">Open BookReadle <span aria-hidden="true">→</span></a>
+        <small>For invited readers</small>
       </div>
-      <div class="desk">
-        <article class="card" id="sample" aria-labelledby="sample-title">
-          <div class="card-head"><span>Try a question</span><span class="bookmark" aria-hidden="true"></span></div>
-          <p class="byline"><cite>Atomic Habits</cite> <span> / </span> James Clear</p>
-          <h2 id="sample-title">What are the four stages of the habit loop, in order?</h2>
-          <form id="quiz" hidden><fieldset><legend>Choose an answer</legend>
-            <label><input type="radio" name="answer" value="a">Trigger → action → result → repeat</label>
-            <label><input type="radio" name="answer" value="b">Cue → craving → response → reward</label>
-            <label><input type="radio" name="answer" value="c">Need → plan → effort → outcome</label>
-          </fieldset><p role="status" id="feedback"></p></form>
-          <details id="fallback"><summary>Reveal the answer</summary><p>Cue → craving → response → reward. A cue sparks a desire, you act on it, and the reward reinforces the loop.</p></details>
-        </article>
-      </div>
-    </div></section>
-    <section id="method" class="wrap method">
-      <div class="method-title"><p class="eyebrow">The method</p><h2>Why close the book<br>to remember it?</h2></div>
-      <div class="essay"><p>A highlighted sentence feels familiar when you see it again. Try explaining it over coffee with the book closed. That little pause while you search for the words is where retrieval practice begins.</p>
-      <p>In <cite>Make It Stick</cite>, Peter C. Brown, Henry L. Roediger III, and Mark A. McDaniel describe how bringing an idea to mind and revisiting it after a delay can strengthen memory. BookReadle gives you a way to practice both.</p>
-      <a class="source" href="https://www.retrievalpractice.org/make-it-stick">Explore the research behind <cite>Make It Stick</cite> ↗</a></div>
+      <figure class="print">
+        <div class="sheet">
+          <div class="art" aria-hidden="true"><div class="sun"></div><div class="volume one"></div><div class="volume two"></div><div class="volume three"></div></div>
+          <blockquote>“To Learn, Retrieve”</blockquote>
+          <figcaption>Chapter 2 of <a href="https://books.google.com/books?vid=ISBN9780674419377"><cite>Make It Stick</cite></a></figcaption>
+        </div>
+      </figure>
     </section>
-    <section class="routine"><div class="wrap"><h2>After your next chapter</h2>
-      <ol class="steps"><li><h3>Choose what you read.</h3><p>Pick your book and the chapter you just finished.</p></li><li><h3>Give recall a try.</h3><p>Answer a few questions from memory, then check what you missed.</p></li><li><h3>Come back to it.</h3><p>Use scheduled reviews to revisit the ideas after some time has passed.</p></li></ol>
-      <a class="cta" href="https://app.bookreadle.com/">Open BookReadle <span aria-hidden="true">↗</span></a></div></section>
+    <section class="method" id="how" aria-labelledby="how-title"><div class="wrap">
+      <h2 id="how-title">How BookReadle works</h2>
+      <ol>
+        <li><h3>Pick your chapter</h3><p>Choose your book and the chapter you just finished.</p></li>
+        <li><h3>Test your memory</h3><p>Take a short quiz with the book closed. Check your answers to see what stuck.</p></li>
+        <li><h3>Revisit the ideas</h3><p>Come back for a scheduled review to practice remembering the chapter again.</p></li>
+      </ol>
+    </div></section>
   </main>
-  <footer class="wrap bar"><span>© 2026 BookReadle</span><a href="mailto:support@bookreadle.com">Contact BookReadle</a></footer>
-  <script src="sample.js" defer></script>
+  <footer class="wrap"><span>© 2026 BookReadle</span><a href="mailto:support@bookreadle.com">Contact</a></footer>
 </body>
 </html>
