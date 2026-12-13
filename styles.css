@@ -28,16 +28,34 @@ h1 em { color: var(--green); }
 .cta { width: fit-content; gap: 1.6rem; padding: .83rem 1.3rem; background: var(--green); border-radius: .4rem; color: white; text-decoration: none; font-weight: 650; }
 .cta:hover { background: #0e392f; }
 small { display: block; margin-top: .55rem; color: #59645d; }
-.print { display: grid; place-items: center; padding: clamp(1.6rem,3vw,3rem); background: #dce5d8; border-radius: .55rem; }
-.sheet { width: min(100%,21rem); background: #f9f2df; border: 1px solid #ded5bb; box-shadow: .45rem .65rem 0 #bdcbbb; padding: 8% 7% 6%; transform: rotate(-2deg); }
-.art { position: relative; aspect-ratio: 1.7; margin: 0 auto 1.3rem; width: 90%; }
-.sun { position: absolute; width: 39%; aspect-ratio: 1; background: #d37541; border-radius: 50%; left: 36%; top: -3%; }
-.volume { position: absolute; height: 17%; border: 3px solid var(--binding); border-left-width: 1rem; border-radius: .7rem .14rem .14rem .7rem; background: repeating-linear-gradient(to bottom,#f4e8c9 0 3px,#cabb99 3px 4px); box-shadow: 0 2px 0 #21392f20; }
-.one { --binding: #356251; width: 82%; bottom: 3%; left: 9%; transform: rotate(2deg); }
-.two { --binding: #b55432; width: 72%; bottom: 21%; left: 16%; transform: rotate(-5deg); }
-.three { --binding: #273e38; width: 69%; bottom: 42%; left: 8%; transform: rotate(-12deg); }
-blockquote { border-top: 1px solid #9a9d87; padding-top: .65rem; font-size: clamp(1.4rem,2.4vw,2.2rem); letter-spacing: -.045em; }
-figcaption { font-size: .86rem; }
+.quiz { background: #fffdf7; border: 1px solid #c1ccbd; border-radius: .85rem; box-shadow: .45rem .45rem 0 #e1e8d9; padding: clamp(1.15rem, 2.4vw, 2rem); }
+.quiz-head, .quiz-foot { display: flex; align-items: center; justify-content: space-between; gap: .75rem; }
+.quiz-head { border-bottom: 1px solid var(--line); padding-bottom: .85rem; }
+.quiz-head cite { font: italic 1.15rem Georgia, serif; }
+.quiz-head span { background: #e7eee1; border-radius: 2rem; padding: .2rem .65rem; font-size: .75rem; }
+.quiz h2 { font-size: clamp(1.45rem,2.1vw,2rem); margin-block: 1rem; letter-spacing: -.035em; }
+.answers { display: grid; gap: .45rem; }
+.answers button { display: flex; align-items: center; text-align: left; gap: .7rem; width: 100%; padding: .5rem .65rem; border-radius: .45rem; border: 1px solid #c9cfc5; background: #fff; color: var(--ink); font: inherit; font-size: .91rem; cursor: pointer; }
+.answers b { display: grid; place-items: center; flex: 0 0 1.65rem; height: 1.65rem; border-radius: .3rem; background: #f0f1e8; }
+.answers button:not(:disabled):hover { border-color: var(--green); background: #f1f5ed; }
+.answers button.correct { border-color: #347652; background: #e4f1e3; }
+.answers button.incorrect { border-color: #ae5748; background: #fbe9e3; }
+.correct b::after { content: "✓"; }
+.incorrect b::after { content: "×"; }
+.answers button.correct b, .answers button.incorrect b { display: inline-flex; align-items: center; justify-content: center; gap: .12rem; }
+.answers button:disabled { opacity: 1; cursor: default; }
+.quiz-foot { margin-top: 1rem; }
+.quiz-feedback { font-size: .86rem; }
+.feedback-correct { color: #245c3e; }
+.feedback-incorrect { color: #833e32; }
+.quiz-reset { flex-shrink: 0; border: 0; background: transparent; padding: .6rem .25rem; font: inherit; font-size: .84rem; text-decoration: underline; cursor: pointer; color: var(--green); }
+.quiz-reset:disabled { visibility: hidden; }
+button:focus-visible, summary:focus-visible { outline: 3px solid #ad6333; outline-offset: 3px; }
+.research { margin-top: 2rem; border-block: 1px solid var(--line); }
+.research summary { padding-block: 1rem; cursor: pointer; font-weight: 650; }
+.research div { max-width: 46rem; padding-bottom: 1rem; }
+.research p + p { margin-top: .75rem; }
+.sources { font-size: .86rem; }
 .method { background: #f0f1e8; border-block: 1px solid #dfe1d5; padding-block: clamp(2rem,3.8vw,4rem); }
 h2 { font-size: clamp(1.95rem,3.2vw,3rem); line-height: 1.15; letter-spacing: -.045em; }
 ol { display: grid; grid-template-columns: repeat(3,1fr); gap: 3rem; padding: 0; margin: 1.55rem 0 0; list-style: none; counter-reset: step; }
@@ -48,7 +66,5 @@ li p { margin-top: .3rem; color: #43534c; }
 footer { color: #506159; font-size: .82rem; }
 @media (max-width: 45rem) {
   .intro { grid-template-columns: 1fr; gap: 2rem; }
-  .print { padding: 1.5rem; }
-  .sheet { width: min(83%,18rem); padding: 1.25rem; }
   ol { grid-template-columns: 1fr; gap: 1.3rem; }
 }

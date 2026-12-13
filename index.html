@@ -17,7 +17,7 @@
   <meta property="og:image" content="assets/og-green.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/logo.png">
-  <link rel="stylesheet" href="styles.css?v=9b380e92">
+  <link rel="stylesheet" href="styles.css?v=recall-1">
 </head>
 <body>
   <header class="wrap"><a class="brand" href="./" aria-label="BookReadle home"><img src="assets/logo.png" width="36" height="36" alt="">BookReadle</a><a class="how-link" href="#how">How it works <span aria-hidden="true">↓</span></a></header>
@@ -29,13 +29,13 @@
         <a class="cta" href="https://app.bookreadle.com/">Open BookReadle <span aria-hidden="true">→</span></a>
         <small>For invited readers</small>
       </div>
-      <figure class="print">
-        <div class="sheet">
-          <div class="art" aria-hidden="true"><div class="sun"></div><div class="volume one"></div><div class="volume two"></div><div class="volume three"></div></div>
-          <blockquote>“To Learn, Retrieve”</blockquote>
-          <figcaption>Chapter 2 of <a href="https://books.google.com/books?vid=ISBN9780674419377"><cite>Make It Stick</cite></a></figcaption>
-        </div>
-      </figure>
+      <article class="quiz" aria-labelledby="sample-question">
+        <div class="quiz-head"><cite>Atomic Habits</cite><span>Sample quiz</span></div>
+        <h2 id="sample-question">Which sequence best describes the four stages of the habit loop?</h2>
+        <div class="answers"><button type="button" data-correct="true"><b>A</b><span>Cue → craving → response → reward</span></button><button type="button"><b>B</b><span>Trigger → action → result → repeat</span></button><button type="button"><b>C</b><span>Need → plan → effort → outcome</span></button><button type="button"><b>D</b><span>Idea → routine → feedback → habit</span></button></div>
+        <div class="quiz-foot"><p class="quiz-feedback" role="status">Choose an answer to see how active recall works.</p><button class="quiz-reset" type="button" disabled>Try again ↻</button></div>
+        <noscript><details><summary>Show answer</summary>A. Cue → craving → response → reward.</details></noscript>
+      </article>
     </section>
     <section class="method" id="how" aria-labelledby="how-title"><div class="wrap">
       <h2 id="how-title">How BookReadle works</h2>
@@ -44,8 +44,15 @@
         <li><h3>Test your memory</h3><p>Take a short quiz with the book closed. Check your answers to see what stuck.</p></li>
         <li><h3>Revisit the ideas</h3><p>Come back for a scheduled review to practice remembering the chapter again.</p></li>
       </ol>
+      <details class="research">
+        <summary>Why quizzes help you remember</summary>
+        <div><p>Close the book and try to name the four stages of a habit. That effort to bring an idea back to mind is <strong>retrieval practice</strong>. In <cite>Make It Stick</cite>, the authors describe how practicing recall can make an idea easier to remember later.</p>
+        <p>In a study of short readings, students who practiced recalling a passage remembered more a week later than students who spent the same time rereading it. Try recalling your answer before looking at the options, then use the feedback to check it.</p>
+        <p class="sources"><a href="https://www.retrievalpractice.org/make-it-stick">About <cite>Make It Stick</cite></a> · <a href="https://doi.org/10.1111/j.1467-9280.2006.01693.x">Read the study</a></p></div>
+      </details>
     </div></section>
   </main>
   <footer class="wrap"><span>© 2026 BookReadle</span><a href="mailto:support@bookreadle.com">Contact</a></footer>
+  <script src="habit-quiz.js" defer></script>
 </body>
 </html>
