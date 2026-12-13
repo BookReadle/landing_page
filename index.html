@@ -20,30 +20,45 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="frame"><a class="brand" href="./"><img src="assets/logo.png" width="36" height="36" alt="">BookReadle</a></header>
-  <main class="frame">
-    <section class="spread" aria-labelledby="headline">
-      <div>
-        <h1 id="headline">Keep the ideas you <em>read for.</em></h1>
-        <p class="lead">A chapter makes perfect sense while you’re reading it. A week later, explaining the idea to a friend can be surprisingly hard.</p>
-        <p>BookReadle turns your nonfiction reading into short chapter quizzes. Recall an idea, check your answer, and revisit it while the book is still fresh.</p>
-        <a class="button" href="https://app.bookreadle.com">Open BookReadle <span aria-hidden="true">→</span></a>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast"><div class="wrap bar">
+    <a class="brand" href="./"><img src="assets/logo.png" width="38" height="38" alt="">BookReadle</a>
+    <nav aria-label="Main"><a href="#method">The method</a><a class="nav-app" href="https://app.bookreadle.com/">Open BookReadle <span aria-hidden="true">↗</span></a></nav>
+  </div></header>
+  <main id="main">
+    <section class="hero"><div class="wrap spread">
+      <div class="intro">
+        <p class="eyebrow"><span class="rule"></span> A reading companion for nonfiction</p>
+        <h1>Close the book.<br><em>Keep the idea.</em></h1>
+        <p class="lead">You remember loving the chapter. Can you explain it a week later? BookReadle helps you bring the ideas back with short chapter quizzes and spaced reviews.</p>
+        <a class="cta" href="https://app.bookreadle.com/">Open BookReadle <span aria-hidden="true">↗</span></a>
+        <p class="note">Sign in with your BookReadle invitation.</p>
       </div>
-      <article aria-labelledby="question">
-        <div class="bookmark" aria-hidden="true"></div>
-        <p class="kicker">Sample question</p>
-        <p class="book"><cite>Atomic Habits</cite> · James Clear</p>
-        <h2 id="question">Which sequence best describes the four stages of the habit loop?</h2>
-        <ol type="A">
-          <li>Cue → craving → response → reward</li>
-          <li>Trigger → action → result → repeat</li>
-          <li>Need → plan → effort → outcome</li>
-          <li>Idea → routine → feedback → habit</li>
-        </ol>
-        <details><summary>Check your answer</summary><p><strong>A.</strong> Seeing your walking shoes is the cue. Wanting fresh air is the craving. Going outside is the response. The pleasure of the walk is the reward.</p></details>
-      </article>
+      <div class="desk">
+        <article class="card" id="sample" aria-labelledby="sample-title">
+          <div class="card-head"><span>Try a question</span><span class="bookmark" aria-hidden="true"></span></div>
+          <p class="byline"><cite>Atomic Habits</cite> <span> / </span> James Clear</p>
+          <h2 id="sample-title">What are the four stages of the habit loop, in order?</h2>
+          <form id="quiz" hidden><fieldset><legend>Choose an answer</legend>
+            <label><input type="radio" name="answer" value="a">Trigger → action → result → repeat</label>
+            <label><input type="radio" name="answer" value="b">Cue → craving → response → reward</label>
+            <label><input type="radio" name="answer" value="c">Need → plan → effort → outcome</label>
+          </fieldset><p role="status" id="feedback"></p></form>
+          <details id="fallback"><summary>Reveal the answer</summary><p>Cue → craving → response → reward. A cue sparks a desire, you act on it, and the reward reinforces the loop.</p></details>
+        </article>
+      </div>
+    </div></section>
+    <section id="method" class="wrap method">
+      <div class="method-title"><p class="eyebrow">The method</p><h2>Why close the book<br>to remember it?</h2></div>
+      <div class="essay"><p>A highlighted sentence feels familiar when you see it again. Try explaining it over coffee with the book closed. That little pause while you search for the words is where retrieval practice begins.</p>
+      <p>In <cite>Make It Stick</cite>, Peter C. Brown, Henry L. Roediger III, and Mark A. McDaniel describe how bringing an idea to mind and revisiting it after a delay can strengthen memory. BookReadle gives you a way to practice both.</p>
+      <a class="source" href="https://www.retrievalpractice.org/make-it-stick">Explore the research behind <cite>Make It Stick</cite> ↗</a></div>
     </section>
+    <section class="routine"><div class="wrap"><h2>After your next chapter</h2>
+      <ol class="steps"><li><h3>Choose what you read.</h3><p>Pick your book and the chapter you just finished.</p></li><li><h3>Give recall a try.</h3><p>Answer a few questions from memory, then check what you missed.</p></li><li><h3>Come back to it.</h3><p>Use scheduled reviews to revisit the ideas after some time has passed.</p></li></ol>
+      <a class="cta" href="https://app.bookreadle.com/">Open BookReadle <span aria-hidden="true">↗</span></a></div></section>
   </main>
-  <footer class="frame">© 2026 BookReadle</footer>
+  <footer class="wrap bar"><span>© 2026 BookReadle</span><a href="mailto:support@bookreadle.com">Contact BookReadle</a></footer>
+  <script src="sample.js" defer></script>
 </body>
 </html>
